@@ -8,16 +8,19 @@ $ conda activate my_env
 $ conda deactivate
 
 Then on anaconda environment which you were built,
-first 
+
+first install antlr-4 using bellow command.
 
 $ conda install -c conda-forge antlr
 
 Proceed ([y]/n)? y
 
+then install python-runtime using commands bellow.
+
 $ conda install -c carta antlr4-python3-runtime
 
 Proceed ([y]/n)? y
-
+then install tensorflow version 1.12 in that environment. Tensorflow 1.12
 $ conda install -c anaconda tensorflow==1.12
 
 $ source ~/.bashrc
@@ -30,7 +33,7 @@ $ conda install -c conda-forge requests
 
 $ conda install -c conda-forge pillow
 
-(my_env) udith@udith-X555LAB:~/temp$ python from_tensorflow.py
+(my_env) udith@udith-X5p55LAB:~/tem$ python from_tensorflow.py
 
 
 
