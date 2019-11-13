@@ -9,6 +9,10 @@ Then you should create an anaconda environment using bellow commands. For this t
 
 `$ conda create --name my_env python=3`
 
+**Note:** If you haven't install anaconda you must install anaconda on you PC before creating anaconda environment. Follow this Tutorial to install.
+
+[How To Install Anaconda on Ubuntu 18.04 ](https://www.digitalocean.com/community/tutorials/how-to-install-anaconda-on-ubuntu-18-04-quickstart) 
+
 After creating the environment you can activate the environment as follow.
 
 `$ conda activate my_env`
