@@ -47,7 +47,9 @@ Then we should install some other packages which needed. Those can be install by
 
 `$ conda install -c conda-forge pillow`
 
-Now you can run your tensorflow model by using TVM. You should download or write your tensorflow python script and try bellow commands.
+Now you can run your tensorflow model by using TVM. You should download or write your tensorflow python script and try bellow commands. You can download example tensorflow model from the link given bellow.
+
+[Tensorfolw example](https://docs.tvm.ai/tutorials/frontend/from_tensorflow.html#sphx-glr-tutorials-frontend-from-tensorflow-py)
 
 First source .bashrc script in home directory using bellow command.
 
