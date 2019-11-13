@@ -23,17 +23,17 @@ If you want to deactivate the conda environment you can do it as follows.
 
 ### Installing Tensorflow on anaconda environment.
 
-Then on your anaconda environment which you were built you should install packages which needed to run tensorflow models. Therefore activate your anaconda environment if you haven't activated and install packages which you needed.
+Then on your anaconda environment which you were built you should install packages which needed to run tensorflow models. Therefore activate your anaconda environment if you haven't activated and install packages which you needed. On activated conda environment,
 
-First install antlr-4 package using bellow command.
+First install **antlr-4** package using bellow command.
 
 `$ conda install -c conda-forge antlr`
 
-Then install python-runtime package using commands bellow.
+Then install **python-runtime** package using commands bellow.
 
 `$ conda install -c carta antlr4-python3-runtime`
 
-then install tensorflow version 1.12 in that environment. Tensorflow 1.12 is the most compatble version with TVM time which this article is written.
+then install **tensorflow version 1.12** in that environment. Tensorflow 1.12 is the most compatble version with TVM time which this article is written.
 
 `$ conda install -c anaconda tensorflow==1.12`
 
@@ -51,7 +51,7 @@ Now you can run your tensorflow model by using TVM. You should download or write
 
 [Tensorfolw example](https://docs.tvm.ai/tutorials/frontend/from_tensorflow.html#sphx-glr-tutorials-frontend-from-tensorflow-py)
 
-First source .bashrc script in home directory using bellow command.
+First source **.bashrc** script in home directory using bellow command.
 
 `$ source ~/.bashrc`
 
@@ -59,9 +59,9 @@ Then activate the anaconda environment which have been created if you haven't ac
 
 `$ conda activate environment_name`
 
-Then finally you can run tensorflow script as bellow.
+Then finally you can run **tensorflow script** as bellow. Chage the directory to the directory contains the python script and run the sccript.
 
 `$ python from_tensorflow.py`
 
-If it says any package is missing you should install those packages and try run the python script again.
+If it says any package is missing you should install those packages and try to run the python script again.
 
