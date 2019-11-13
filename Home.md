@@ -59,7 +59,7 @@ Then activate the anaconda environment which have been created if you haven't ac
 
 `$ conda activate environment_name`
 
-Then finally you can run **tensorflow script** as bellow. Chage the directory to the directory contains the python script and run the sccript.
+Then finally you can run **tensorflow script** as bellow. Chage the directory to the directory contains the python script and run the script.
 
 `$ python from_tensorflow.py`
 
