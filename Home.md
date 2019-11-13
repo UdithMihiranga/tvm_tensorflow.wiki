@@ -1,5 +1,5 @@
 
-# Compile and Run a Tensorflow Models using tvm in CPU.
+# Compiling and Running a Tensorflow Models using tvm in CPU.
 
 First install TVM and LLVM as above wiki.
 
@@ -33,7 +33,7 @@ Then install **python-runtime** package using commands bellow.
 
 `$ conda install -c carta antlr4-python3-runtime`
 
-then install **tensorflow version 1.12** in that environment. Tensorflow 1.12 is the most compatble version with TVM time which this article is written.
+Then install **tensorflow version 1.12** in that environment. Tensorflow 1.12 is the most compatble version with TVM time which this article is written.
 
 `$ conda install -c anaconda tensorflow==1.12`
 
