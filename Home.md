@@ -5,11 +5,11 @@ First install TVM and LLVM as above wiki.
 
 ### Creating  an anaconda environment
 
-Then you should create an anaconda environment using bellow commands. For this task you should create the anaconda environmet using python version 3. Here is the command for create an anaconda environment with name **my_env** with python version 3.
+Then you should create an anaconda environment using bellow commands. For this task you should create the anaconda environmet using python version 3. Following commands are for create an anaconda environment with name **my_env** with python version 3.
 
 `$ conda create --name my_env python=3`
 
-**Note:** If you haven't install anaconda you must install anaconda on you PC before creating anaconda environment. Follow this Tutorial to install.
+**Note:** If you haven't install anaconda you must install anaconda on you PC before creating anaconda environment. Follow this Tutorial to install anaconda.
 
 [How To Install Anaconda on Ubuntu 18.04 ](https://www.digitalocean.com/community/tutorials/how-to-install-anaconda-on-ubuntu-18-04-quickstart) 
 
@@ -27,7 +27,7 @@ If you want to deactivate the conda environment you can do it as follows.
 
 ### Installing Tensorflow on anaconda environment.
 
-Then on your anaconda environment which you were built you should install packages which needed to run tensorflow models. Therefore activate your anaconda environment if you haven't activated and install packages which you needed. On activated conda environment,
+Then on your anaconda environment which you were built you should install packages which needed to run tensorflow models. Therefore activate your anaconda environment if you haven't activated and install packages which you needed. On **activated conda environment**,
 
 First install **antlr-4** package using bellow command.
 
@@ -63,7 +63,7 @@ Then activate the anaconda environment which have been created if you haven't ac
 
 `$ conda activate environment_name`
 
-Then finally you can run **tensorflow script** as bellow. Chage the directory to the directory contains the python script and run the script.
+Then finally you can run **tensorflow script** as bellow. Change the directory to the directory which contains the python script and run the script.
 
 `$ python from_tensorflow.py`
 
